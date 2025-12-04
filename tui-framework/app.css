@@ -1,0 +1,10 @@
+ComplexDataTable {
+    height: 100%;
+    border: thick #000000;
+    background: #ffffff;
+    color: #000000;
+}
+
+ComplexDataTable:focus {
+    border: thick #ffffff;
+}
